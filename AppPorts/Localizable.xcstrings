@@ -1,6 +1,3569 @@
 {
   "sourceLanguage" : "zh-Hans",
   "strings" : {
+    "已有 %d 个卷" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d مجلدات موجودة"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d ⠦⠕⠇⠥⠍⠑⠎ ⠁⠇⠗⠑⠁⠙⠽"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d Volumes vorhanden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d volumes already"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d volumoj jam"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d volúmenes ya"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d volumes déjà"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d वॉल्यूम पहले से"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d volume sudah ada"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d volumi già"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "既存 %d 個のボリューム"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기존 %d개 볼륨"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d volumes aanwezig"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d wolumenów już jest"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d volumes já"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уже %d томов"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มี %d โวลุ่มอยู่แล้ว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d birim zaten var"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d ổ đã có"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已有 %d 个卷"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已有 %d 個卷宗"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已有 %d 个卷"
+          }
+        }
+      }
+    },
+
+    "创建 APFS 卷" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إنشاء وحدة تخزين APFS"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠉⠗⠑⠁⠞⠑ ⠠⠁⠠⠏⠠⠋⠠⠎ ⠠⠦⠕⠇⠥⠍⠑"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS-Volume erstellen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create APFS Volume"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Krei APFS-volumon"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear volumen APFS"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer un volume APFS"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS वॉल्यूम बनाएं"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buat Volume APFS"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea volume APFS"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS ボリュームを作成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS 볼륨 생성"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS-volume aanmaken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utwórz wolumen APFS"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criar volume APFS"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создать том APFS"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สร้างโวลุ่ม APFS"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS Birimi Oluştur"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tạo ổ APFS"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "创建 APFS 卷"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "建立 APFS 卷宗"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "创建 APFS 卷"
+          }
+        }
+      }
+    },
+    "APFS 卷" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وحدة تخزين APFS"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠁⠠⠏⠠⠋⠠⠎ ⠠⠦⠕⠇⠥⠍⠑"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS-Volume"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS Volume"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS-volumo"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumen APFS"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume de type APFS"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS वॉल्यूम"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume berformat APFS"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume in formato APFS"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS ボリューム"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS 볼륨"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS-volume"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wolumen APFS"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume no formato APFS"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Том APFS"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โวลุ่ม APFS"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS Birimi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ổ APFS"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS 卷"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS 卷宗"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS 卷"
+          }
+        }
+      }
+    },
+    "AppPorts 创建的卷" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وحدات التخزين التي أنشأها AppPorts"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠦⠕⠇⠥⠍⠑⠎ ⠠⠉⠗⠑⠁⠞⠑⠙ ⠃⠽ ⠠⠁⠏⠏⠠⠏⠕⠗⠞⠎"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von AppPorts erstellte Volumes"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumes Created by AppPorts"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumoj kreitaj de AppPorts"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volúmenes creados por AppPorts"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumes créés par AppPorts"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppPorts द्वारा बनाए गए वॉल्यूम"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume yang Dibuat AppPorts"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumi creati da AppPorts"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppPorts が作成したボリューム"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppPorts가 생성한 볼륨"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Door AppPorts aangemaakte volumes"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wolumeny utworzone przez AppPorts"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumes criados pelo AppPorts"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тома, созданные AppPorts"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โวลุ่มที่ AppPorts สร้าง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppPorts Tarafından Oluşturulan Birimler"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ổ do AppPorts tạo"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppPorts 创建的卷"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppPorts 建立的卷宗"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppPorts 创建的卷"
+          }
+        }
+      }
+    },
+    "删除卷" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف وحدة التخزين"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠙⠑⠇⠑⠞⠑ ⠠⠦⠕⠇⠥⠍⠑"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume löschen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Volume"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forigi volumon"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar volumen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer le volume"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम हटाएं"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus Volume"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina volume"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームを削除"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨 삭제"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume verwijderen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń wolumen"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apagar volume"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить том"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบโวลุ่ม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birimi Sil"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa ổ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除卷"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪除卷宗"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除卷"
+          }
+        }
+      }
+    },
+    "卸载卷" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إلغاء تركيب وحدة التخزين"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠥⠝⠍⠕⠥⠝⠞ ⠠⠦⠕⠇⠥⠍⠑"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume aushängen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unmount Volume"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demeti volumon"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desmontar volumen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Démonter le volume"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम अनमाउंट करें"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lepas Volume"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smonta volume"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームを取り出す"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨 마운트 해제"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume ontkoppelen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odmontuj wolumen"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desmontar volume"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отключить том"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถอดโวลุ่ม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birimin Bağlantısını Kes"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ngắt kết nối ổ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卸载卷"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卸載卷宗"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卸载卷"
+          }
+        }
+      }
+    },
+    "挂载卷" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تركيب وحدة التخزين"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠍⠕⠥⠝⠞ ⠠⠦⠕⠇⠥⠍⠑"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume einhängen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mount Volume"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Munti volumon"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Montar volumen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monter le volume"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम माउंट करें"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasang Volume"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monta volume"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームをマウント"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨 마운트"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume koppelen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamontuj wolumen"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Montar volume"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключить том"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมานต์โวลุ่ม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birimi Bağla"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gắn kết ổ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "挂载卷"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "掛載卷宗"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "挂载卷"
+          }
+        }
+      }
+    },
+    "未找到该卷（磁盘可能未连接）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتم العثور على وحدة التخزين (قد يكون القرص غير متصل)"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠦⠕⠇⠥⠍⠑ ⠝⠕⠞ ⠋⠕⠥⠝⠙ ⠐⠣⠙⠊⠎⠅ ⠍⠁⠽ ⠃⠑ ⠙⠊⠎⠉⠕⠝⠝⠑⠉⠞⠑⠙⠐⠜"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume nicht gefunden (Datenträger möglicherweise getrennt)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume not found (disk may be disconnected)"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumo ne trovita (eble la disko malestas)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encontró el volumen (el disco puede estar desconectado)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume introuvable (le disque est peut-être débranché)"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम नहीं मिला (हो सकता है डिस्क जुड़ी न हो)"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume tidak ditemukan (disk mungkin terputus)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume non trovato (il disco potrebbe essere scollegato)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームが見つかりません（ディスクが接続されていない可能性があります）"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨을 찾을 수 없음(디스크가 연결되지 않았을 수 있음)"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume niet gevonden (schijf is mogelijk losgekoppeld)"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie znaleziono wolumenu (dysk może być odłączony)"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume não encontrado (o disco pode estar desconectado)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Том не найден (возможно, диск отключён)"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พบโวลุ่ม (อาจไม่ได้เชื่อมต่อดิสก์)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birim bulunamadı (disk bağlı olmayabilir)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không tìm thấy ổ (có thể đĩa chưa được kết nối)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未找到该卷（磁盘可能未连接）"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "找不到該卷宗（磁碟可能未連接）"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未找到该卷（磁盘可能未连接）"
+          }
+        }
+      }
+    },
+    "正在检查卷状态…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ التحقق من حالة وحدة التخزين…"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠉⠓⠑⠉⠅⠊⠝⠛ ⠦⠕⠇⠥⠍⠑ ⠎⠞⠁⠞⠥⠎…"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume-Status wird geprüft…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking volume status…"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontrolante volumon…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comprobando el estado del volumen…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérification de l’état du volume…"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम स्थिति जाँची जा रही है…"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Memeriksa status volume…"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifica dello stato del volume…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームの状態を確認中…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨 상태 확인 중…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumestatus controleren…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdzanie stanu wolumenu…"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verificando o estado do volume…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверка состояния тома…"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังตรวจสอบสถานะโวลุ่ม…"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birim durumu denetleniyor…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang kiểm tra trạng thái ổ…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在检查卷状态…"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在檢查卷宗狀態…"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在检查卷状态…"
+          }
+        }
+      }
+    },
+    "正在读取磁盘…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ قراءة الأقراص…"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠗⠑⠁⠙⠊⠝⠛ ⠙⠊⠎⠅⠎…"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenträger werden gelesen…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reading disks…"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legante diskojn…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leyendo discos…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lecture des disques…"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "डिस्क पढ़ी जा रही हैं…"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Membaca disk…"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lettura dei dischi…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ディスクを読み込み中…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "디스크 읽는 중…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schijven lezen…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odczytywanie dysków…"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lendo discos…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтение дисков…"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังอ่านดิสก์…"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diskler okunuyor…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang đọc đĩa…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在读取磁盘…"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在讀取磁碟…"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在读取磁盘…"
+          }
+        }
+      }
+    },
+    "磁盘" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قرص"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠙⠊⠎⠅"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenträger"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disko"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disco"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disque"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "डिस्क"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cakram"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disco"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ディスク"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "디스크"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schijf"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dysk"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disco"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Диск"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดิสก์"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk Sürücüsü"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đĩa"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "磁盘"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "磁碟"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "磁盘"
+          }
+        }
+      }
+    },
+    "可用 %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متاح %@"
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠁⠦⠁⠊⠇⠁⠃⠇⠑ %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfügbar %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Available %@"
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponebla %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponible %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponible %@"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "उपलब्ध %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tersedia %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponibile %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空き容量 %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용 가능 %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschikbaar %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dostępne %@"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponível %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ว่าง %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanılabilir %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Còn trống %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用 %@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用 %@"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可用 %@"
+          }
+        }
+      }
+    },
+    "卷与磁盘共享可用空间，不设容量上限，不需要预先分配大小。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تتشارك وحدة التخزين المساحة المتاحة مع القرص، وليس لها حد للسعة، ولا تحتاج إلى تخصيص مسبق."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠑ ⠦⠕⠇⠥⠍⠑ ⠎⠓⠁⠗⠑⠎ ⠋⠗⠑⠑ ⠎⠏⠁⠉⠑ ⠺⠊⠞⠓ ⠊⠞⠎ ⠙⠊⠎⠅⠂ ⠓⠁⠎ ⠝⠕ ⠉⠁⠏⠁⠉⠊⠞⠽ ⠇⠊⠍⠊⠞⠂ ⠁⠝⠙ ⠝⠑⠑⠙⠎ ⠝⠕ ⠏⠗⠑⠁⠇⠇⠕⠉⠁⠞⠊⠕⠝⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Volume teilt den freien Speicherplatz mit seinem Datenträger, hat keine Kapazitätsgrenze und muss nicht vorab zugewiesen werden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The volume shares free space with its disk, has no capacity limit, and needs no preallocation."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La volumo kunhavas liberan spacon kun sia disko, havas neniun kapacitan limon kaj bezonas neniun antaŭrezervon."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El volumen comparte el espacio libre con su disco, no tiene límite de capacidad y no requiere asignación previa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le volume partage l’espace libre avec son disque, sans limite de capacité ni préallocation."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम अपनी डिस्क के साथ खाली स्थान साझा करता है, इसकी कोई क्षमता सीमा नहीं है और पहले से आवंटन की आवश्यकता नहीं है।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume berbagi ruang kosong dengan disk, tidak memiliki batas kapasitas, dan tidak perlu alokasi awal."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il volume condivide lo spazio libero con il disco, non ha limiti di capacità e non richiede preallocazione."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームはディスクと空き容量を共有し、容量の上限がなく、事前の割り当ても不要です。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨은 디스크와 여유 공간을 공유하며 용량 제한이 없고 미리 할당할 필요도 없습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het volume deelt vrije ruimte met de schijf, heeft geen capaciteitslimiet en vereist geen voorafgaande toewijzing."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wolumen współdzieli wolne miejsce z dyskiem, nie ma limitu pojemności i nie wymaga wstępnego przydziału."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O volume compartilha o espaço livre com o disco, não tem limite de capacidade e não precisa de pré-alocação."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Том использует свободное место диска совместно, не имеет ограничения ёмкости и не требует предварительного выделения."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โวลุ่มใช้พื้นที่ว่างร่วมกับดิสก์ ไม่มีขีดจำกัดความจุ และไม่ต้องจัดสรรล่วงหน้า"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birim, diskle boş alanı paylaşır; kapasite sınırı yoktur ve önceden ayırma gerektirmez."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ổ dùng chung dung lượng trống với đĩa, không có giới hạn dung lượng và không cần cấp phát trước."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷与磁盘共享可用空间，不设容量上限，不需要预先分配大小。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷宗與磁碟共享可用空間，不設容量上限，不需要預先分配大小。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷与磁盘共享可用空间，不设容量上限，不需要预先分配大小。"
+          }
+        }
+      }
+    },
+    "将永久删除卷「%@」及其上的所有数据，此操作无法撤销。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سيتم حذف وحدة التخزين «%@» وجميع بياناتها نهائيًا. لا يمكن التراجع عن هذا الإجراء."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠊⠎ ⠏⠑⠗⠍⠁⠝⠑⠝⠞⠇⠽ ⠙⠑⠇⠑⠞⠑⠎ ⠞⠓⠑ ⠦⠕⠇⠥⠍⠑ ⠦%@⠴ ⠁⠝⠙ ⠁⠇⠇ ⠊⠞⠎ ⠙⠁⠞⠁⠲ ⠠⠞⠓⠊⠎ ⠉⠁⠝⠝⠕⠞ ⠃⠑ ⠥⠝⠙⠕⠝⠑⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dadurch werden das Volume „%@“ und alle seine Daten endgültig gelöscht. Das kann nicht rückgängig gemacht werden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This permanently deletes the volume “%@” and all its data. This cannot be undone."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tio ĉi porĉiame forigos la volumon „%@“ kaj ĉiujn ĝiajn datumojn. Ne eblas malfari."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esto elimina de forma permanente el volumen «%@» y todos sus datos. No se puede deshacer."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cela supprime définitivement le volume « %@ » et toutes ses données. Action irréversible."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "यह वॉल्यूम «%@» और उसका सारा डेटा स्थायी रूप से हटा देगा। इसे पूर्ववत नहीं किया जा सकता।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tindakan ini menghapus volume “%@” dan semua datanya secara permanen. Tidak dapat dibatalkan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questa operazione elimina definitivamente il volume «%@» e tutti i suoi dati. Non può essere annullata."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリューム「%@」とそのすべてのデータを完全に削除します。この操作は取り消せません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨 “%@”과(와) 모든 데이터를 영구적으로 삭제합니다. 이 작업은 되돌릴 수 없습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiermee worden het volume ‘%@’ en alle gegevens definitief verwijderd. Dit kan niet ongedaan worden gemaakt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spowoduje to trwałe usunięcie wolumenu „%@” i wszystkich jego danych. Nie można tego cofnąć."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Isto apaga permanentemente o volume «%@» e todos os seus dados. Não pode ser desfeito."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Том «%@» и все его данные будут удалены безвозвратно. Это действие нельзя отменить."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การดำเนินการนี้จะลบโวลุ่ม “%@” และข้อมูลทั้งหมดอย่างถาวร ไม่สามารถย้อนกลับได้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu işlem “%@” birimini ve tüm verilerini kalıcı olarak siler. Geri alınamaz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thao tác này xóa vĩnh viễn ổ “%@” và toàn bộ dữ liệu trên đó. Không thể hoàn tác."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将永久删除卷「%@」及其上的所有数据，此操作无法撤销。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "將永久刪除卷宗「%@」及其上的所有資料，此操作無法復原。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将永久删除卷「%@」及其上的所有数据，此操作无法撤销。"
+          }
+        }
+      }
+    },
+    "没有找到可用的外置 APFS 磁盘。请连接已格式化为 APFS 的外置磁盘。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يوجد قرص APFS خارجي متاح. وصّل قرصًا خارجيًا منسقًا بصيغة APFS."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠝⠕ ⠑⠭⠞⠑⠗⠝⠁⠇ ⠠⠁⠠⠏⠠⠋⠠⠎ ⠙⠊⠎⠅ ⠊⠎ ⠁⠦⠁⠊⠇⠁⠃⠇⠑⠲ ⠠⠉⠕⠝⠝⠑⠉⠞ ⠁⠝ ⠑⠭⠞⠑⠗⠝⠁⠇ ⠙⠊⠎⠅ ⠋⠕⠗⠍⠁⠞⠞⠑⠙ ⠁⠎ ⠠⠁⠠⠏⠠⠋⠠⠎⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein externer APFS-Datenträger verfügbar. Verbinde einen als APFS formatierten Datenträger."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No external APFS disk is available. Connect an external disk formatted as APFS."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neniu ekstera APFS-disko haveblas. Konektu eksteran diskon formatitan kiel APFS."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay ningún disco APFS externo disponible. Conecta un disco externo formateado como APFS."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun disque APFS externe n’est disponible. Branchez un disque externe formaté en APFS."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "कोई बाहरी APFS डिस्क उपलब्ध नहीं है। APFS में फ़ॉर्मेट की गई बाहरी डिस्क कनेक्ट करें।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak ada disk APFS eksternal yang tersedia. Hubungkan disk eksternal yang diformat APFS."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun disco APFS esterno disponibile. Collega un disco esterno formattato come APFS."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用できる外付け APFS ディスクがありません。APFS でフォーマットした外付けディスクを接続してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용할 수 있는 외장 APFS 디스크가 없습니다. APFS로 포맷된 외장 디스크를 연결하십시오."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Er is geen externe APFS-schijf beschikbaar. Sluit een als APFS geformatteerde schijf aan."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak dostępnego zewnętrznego dysku APFS. Podłącz dysk zewnętrzny sformatowany w APFS."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não há nenhum disco APFS externo disponível. Conecte um disco externo formatado como APFS."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет доступного внешнего диска APFS. Подключите внешний диск, отформатированный в APFS."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พบดิสก์ APFS ภายนอกที่ใช้ได้ โปรดเชื่อมต่อดิสก์ภายนอกที่ฟอร์แมตเป็น APFS"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanılabilir harici APFS diski yok. APFS olarak biçimlendirilmiş bir harici disk bağlayın."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không có đĩa APFS ngoài nào khả dụng. Hãy kết nối đĩa ngoài đã định dạng APFS."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "没有找到可用的外置 APFS 磁盘。请连接已格式化为 APFS 的外置磁盘。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "找不到可用的外接 APFS 磁碟。請連接已格式化為 APFS 的外接磁碟。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "没有找到可用的外置 APFS 磁盘。请连接已格式化为 APFS 的外置磁盘。"
+          }
+        }
+      }
+    },
+    "请输入有效的卷名称：不能为空、不能以点开头，且不能包含 / : 换行等字符。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل اسم وحدة تخزين صالحًا: غير فارغ، ولا يبدأ بنقطة، ولا يحتوي على / : أو أسطر جديدة."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠑⠝⠞⠑⠗ ⠁ ⠦⠁⠇⠊⠙ ⠦⠕⠇⠥⠍⠑ ⠝⠁⠍⠑⠒ ⠝⠕⠞ ⠑⠍⠏⠞⠽⠂ ⠝⠕⠞ ⠎⠞⠁⠗⠞⠊⠝⠛ ⠺⠊⠞⠓ ⠁ ⠙⠕⠞⠂ ⠁⠝⠙ ⠺⠊⠞⠓⠕⠥⠞ ⠸⠌ ⠒ ⠕⠗ ⠇⠊⠝⠑ ⠃⠗⠑⠁⠅⠎⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib einen gültigen Volumenamen ein: nicht leer, nicht mit Punkt beginnend und ohne / : oder Zeilenumbrüche."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a valid volume name: not empty, not starting with a dot, and without / : or line breaks."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enigu validan volumonomon: ne malplena, ne komenciĝanta per punkto, kaj sen / : aŭ linisaltoj."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introduce un nombre de volumen válido: no vacío, sin empezar por punto y sin / : ni saltos de línea."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisissez un nom de volume valide : non vide, sans point initial et sans / : ni saut de ligne."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "मान्य वॉल्यूम नाम दर्ज करें: खाली नहीं, बिंदु से शुरू न हो, और इसमें / : या पंक्ति विराम न हो।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masukkan nama volume yang valid: tidak kosong, tidak diawali titik, dan tanpa / : atau jeda baris."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserisci un nome di volume valido: non vuoto, senza punto iniziale e senza / : né interruzioni di riga."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有効なボリューム名を入力してください。空、先頭のピリオド、/ : や改行は使用できません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "올바른 볼륨 이름을 입력하십시오. 비어 있거나 점으로 시작하거나 / : 또는 줄바꿈을 포함할 수 없습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer een geldige volumenaam in: niet leeg, niet met een punt beginnend en zonder / : of regeleinden."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wprowadź prawidłową nazwę wolumenu: niepustą, nierozpoczynającą się kropką i bez / : ani podziałów wiersza."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insira um nome de volume válido: não vazio, sem começar por ponto e sem / : nem quebras de linha."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите допустимое имя тома: не пустое, без точки в начале и без / : и переводов строки."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ป้อนชื่อโวลุ่มที่ถูกต้อง: ต้องไม่ว่าง ไม่ขึ้นต้นด้วยจุด และต้องไม่มี / : หรือการขึ้นบรรทัดใหม่"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçerli bir birim adı girin: boş olmasın, nokta ile başlamasın ve / : ya da satır sonu içermesin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập tên ổ hợp lệ: không trống, không bắt đầu bằng dấu chấm và không chứa / : hay xuống dòng."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请输入有效的卷名称：不能为空、不能以点开头，且不能包含 / : 换行等字符。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請輸入有效的卷宗名稱：不能為空、不能以點開頭，且不能包含 / : 換行等字元。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请输入有效的卷名称：不能为空、不能以点开头，且不能包含 / : 换行等字符。"
+          }
+        }
+      }
+    },
+    "所选磁盘的 APFS 容器已不可用，请重新连接磁盘后再试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يعد حاوية APFS على القرص المحدد متاحة. أعد توصيل القرص وحاول مرة أخرى."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠑ ⠠⠁⠠⠏⠠⠋⠠⠎ ⠉⠕⠝⠞⠁⠊⠝⠑⠗ ⠕⠝ ⠞⠓⠑ ⠎⠑⠇⠑⠉⠞⠑⠙ ⠙⠊⠎⠅ ⠊⠎ ⠝⠕ ⠇⠕⠝⠛⠑⠗ ⠁⠦⠁⠊⠇⠁⠃⠇⠑⠲ ⠠⠗⠑⠉⠕⠝⠝⠑⠉⠞ ⠞⠓⠑ ⠙⠊⠎⠅ ⠁⠝⠙ ⠞⠗⠽ ⠁⠛⠁⠊⠝⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der APFS-Container des ausgewählten Datenträgers ist nicht mehr verfügbar. Verbinde den Datenträger erneut und versuche es noch einmal."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The APFS container on the selected disk is no longer available. Reconnect the disk and try again."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La APFS-ujo sur la elektita disko ne plu haveblas. Rekonektu la diskon kaj reprovu."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El contenedor APFS del disco seleccionado ya no está disponible. Vuelve a conectar el disco e inténtalo de nuevo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le conteneur APFS du disque sélectionné n’est plus disponible. Rebranchez le disque et réessayez."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "चयनित डिस्क का APFS कंटेनर अब उपलब्ध नहीं है। डिस्क को फिर से कनेक्ट करके पुनः प्रयास करें।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontainer APFS pada disk yang dipilih tidak lagi tersedia. Hubungkan kembali disk lalu coba lagi."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il contenitore APFS del disco selezionato non è più disponibile. Ricollega il disco e riprova."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したディスクの APFS コンテナは利用できなくなりました。ディスクを接続し直してから再試行してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 디스크의 APFS 컨테이너를 사용할 수 없습니다. 디스크를 다시 연결한 후 재시도하십시오."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De APFS-container op de geselecteerde schijf is niet meer beschikbaar. Sluit de schijf opnieuw aan en probeer het nogmaals."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontener APFS na wybranym dysku nie jest już dostępny. Podłącz dysk ponownie i spróbuj jeszcze raz."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O contentor APFS do disco selecionado já não está disponível. Volte a ligar o disco e tente novamente."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Контейнер APFS на выбранном диске больше недоступен. Подключите диск заново и повторите попытку."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คอนเทนเนอร์ APFS บนดิสก์ที่เลือกไม่พร้อมใช้งานแล้ว โปรดเชื่อมต่อดิสก์ใหม่แล้วลองอีกครั้ง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seçilen diskteki APFS kapsayıcısı artık kullanılamıyor. Diski yeniden bağlayıp tekrar deneyin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vùng chứa APFS trên đĩa đã chọn không còn khả dụng. Hãy kết nối lại đĩa và thử lại."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选磁盘的 APFS 容器已不可用，请重新连接磁盘后再试。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所選磁碟的 APFS 容器已無法使用，請重新連接磁碟後再試。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选磁盘的 APFS 容器已不可用，请重新连接磁盘后再试。"
+          }
+        }
+      }
+    },
+    "该磁盘上已有同名卷「%@」，请换一个名称。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توجد بالفعل وحدة تخزين باسم «%@» على هذا القرص. اختر اسمًا آخر."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠁ ⠦⠕⠇⠥⠍⠑ ⠝⠁⠍⠑⠙ ⠦%@⠴ ⠁⠇⠗⠑⠁⠙⠽ ⠑⠭⠊⠎⠞⠎ ⠕⠝ ⠞⠓⠊⠎ ⠙⠊⠎⠅⠲ ⠠⠉⠓⠕⠕⠎⠑ ⠁⠝⠕⠞⠓⠑⠗ ⠝⠁⠍⠑⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf diesem Datenträger gibt es bereits ein Volume namens „%@“. Wähle einen anderen Namen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A volume named “%@” already exists on this disk. Choose another name."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sur ĉi tiu disko jam ekzistas volumo nomata „%@“. Elektu alian nomon."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ya existe un volumen llamado «%@» en este disco. Elige otro nombre."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un volume nommé « %@ » existe déjà sur ce disque. Choisissez un autre nom."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "इस डिस्क पर «%@» नाम का वॉल्यूम पहले से है। कोई दूसरा नाम चुनें।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume bernama “%@” sudah ada di disk ini. Pilih nama lain."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esiste già un volume chiamato «%@» su questo disco. Scegli un altro nome."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このディスクには「%@」という名前のボリュームがすでにあります。別の名前を選んでください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 디스크에 “%@” 이름의 볼륨이 이미 있습니다. 다른 이름을 선택하십시오."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Er staat al een volume met de naam ‘%@’ op deze schijf. Kies een andere naam."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na tym dysku istnieje już wolumen o nazwie „%@”. Wybierz inną nazwę."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Já existe um volume chamado «%@» neste disco. Escolha outro nome."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На этом диске уже есть том «%@». Выберите другое имя."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มีโวลุ่มชื่อ “%@” บนดิสก์นี้อยู่แล้ว โปรดเลือกชื่ออื่น"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu diskte “%@” adlı bir birim zaten var. Başka bir ad seçin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã có ổ tên “%@” trên đĩa này. Hãy chọn tên khác."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "该磁盘上已有同名卷「%@」，请换一个名称。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "該磁碟上已有同名卷宗「%@」，請換一個名稱。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "该磁盘上已有同名卷「%@」，请换一个名称。"
+          }
+        }
+      }
+    },
+    "挂载位置已被占用：%@。请换一个卷名称。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "موقع التركيب مستخدم بالفعل: %@. اختر اسم وحدة تخزين آخر."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠑ ⠍⠕⠥⠝⠞ ⠇⠕⠉⠁⠞⠊⠕⠝ ⠊⠎ ⠁⠇⠗⠑⠁⠙⠽ ⠊⠝ ⠥⠎⠑⠒ %@⠲ ⠠⠉⠓⠕⠕⠎⠑ ⠁⠝⠕⠞⠓⠑⠗ ⠦⠕⠇⠥⠍⠑ ⠝⠁⠍⠑⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Einhängepunkt wird bereits verwendet: %@. Wähle einen anderen Volumenamen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The mount location is already in use: %@. Choose another volume name."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La muntpunkto jam estas uzata: %@. Elektu alian volumonomon."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La ubicación de montaje ya está en uso: %@. Elige otro nombre de volumen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’emplacement de montage est déjà utilisé : %@. Choisissez un autre nom de volume."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "माउंट स्थान पहले से उपयोग में है: %@। कोई दूसरा वॉल्यूम नाम चुनें।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lokasi pemasangan sudah digunakan: %@. Pilih nama volume lain."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il punto di montaggio è già in uso: %@. Scegli un altro nome di volume."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マウント位置はすでに使用されています：%@。別のボリューム名を選んでください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마운트 위치가 이미 사용 중입니다: %@. 다른 볼륨 이름을 선택하십시오."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De koppelingslocatie is al in gebruik: %@. Kies een andere volumenaam."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miejsce montowania jest już zajęte: %@. Wybierz inną nazwę wolumenu."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O local de montagem já está em uso: %@. Escolha outro nome de volume."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Точка подключения уже используется: %@. Выберите другое имя тома."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตำแหน่งเมานต์ถูกใช้งานแล้ว: %@ โปรดเลือกชื่อโวลุ่มอื่น"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bağlama konumu zaten kullanımda: %@. Başka bir birim adı seçin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vị trí gắn kết đã được sử dụng: %@. Hãy chọn tên ổ khác."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "挂载位置已被占用：%@。请换一个卷名称。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "掛載位置已被佔用：%@。請換一個卷宗名稱。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "挂载位置已被占用：%@。请换一个卷名称。"
+          }
+        }
+      }
+    },
+    "无法确认新卷已正确创建（%@）。请到“磁盘工具”中检查。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذر التحقق من وحدة التخزين الجديدة (%@). تحقق منها في «أداة القرص»."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠉⠕⠥⠇⠙ ⠝⠕⠞ ⠦⠑⠗⠊⠋⠽ ⠞⠓⠑ ⠝⠑⠺ ⠦⠕⠇⠥⠍⠑ ⠐⠣%@⠐⠜⠲ ⠠⠉⠓⠑⠉⠅ ⠊⠞ ⠊⠝ ⠠⠙⠊⠎⠅ ⠠⠥⠞⠊⠇⠊⠞⠽⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das neue Volume (%@) konnte nicht bestätigt werden. Prüfe es im Festplattendienstprogramm."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not verify the new volume (%@). Check it in Disk Utility."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne eblis kontroli la novan volumon (%@). Kontrolu ĝin en «Diskutilo»."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo verificar el nuevo volumen (%@). Compruébalo en Utilidad de Discos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de vérifier le nouveau volume (%@). Vérifiez-le dans Utilitaire de disque."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "नया वॉल्यूम (%@) सत्यापित नहीं किया जा सका। इसे ‘डिस्क यूटिलिटी’ में जाँचें।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak dapat memverifikasi volume baru (%@). Periksa di ‘Utilitas Disk’."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile verificare il nuovo volume (%@). Controllalo in Utility Disco."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいボリューム（%@）を確認できませんでした。「ディスクユーティリティ」で確認してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 볼륨(%@)을 확인할 수 없습니다. ‘디스크 유틸리티’에서 확인하십시오."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het nieuwe volume (%@) kon niet worden geverifieerd. Controleer het in Schijfhulpprogramma."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się zweryfikować nowego wolumenu (%@). Sprawdź go w Narzędziu dyskowym."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível verificar o novo volume (%@). Verifique-o em Utilitário de Disco."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось подтвердить новый том (%@). Проверьте его в «Дисковой утилите»."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถตรวจสอบโวลุ่มใหม่ (%@) ได้ โปรดตรวจสอบใน ‘ยูทิลิตี้ดิสก์’"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni birim (%@) doğrulanamadı. ‘Disk İzlencesi’nde denetleyin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể xác minh ổ mới (%@). Hãy kiểm tra trong “Tiện ích đĩa”."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法确认新卷已正确创建（%@）。请到“磁盘工具”中检查。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法確認新卷宗已正確建立（%@）。請到「磁碟工具程式」中檢查。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法确认新卷已正确创建（%@）。请到“磁盘工具”中检查。"
+          }
+        }
+      }
+    },
+    "卷已创建，但未能挂载（%@）。可在卷管理中重新挂载或删除。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم إنشاء وحدة التخزين ولكن تعذر تركيبها (%@). يمكنك تركيبها أو حذفها من إدارة وحدات التخزين."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠑ ⠦⠕⠇⠥⠍⠑ ⠺⠁⠎ ⠉⠗⠑⠁⠞⠑⠙ ⠃⠥⠞ ⠉⠕⠥⠇⠙ ⠝⠕⠞ ⠃⠑ ⠍⠕⠥⠝⠞⠑⠙ ⠐⠣%@⠐⠜⠲ ⠠⠍⠕⠥⠝⠞ ⠕⠗ ⠙⠑⠇⠑⠞⠑ ⠊⠞ ⠋⠗⠕⠍ ⠦⠕⠇⠥⠍⠑ ⠍⠁⠝⠁⠛⠑⠍⠑⠝⠞⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Volume wurde erstellt, konnte aber nicht eingehängt werden (%@). Hänge oder lösche es in der Volume-Verwaltung."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The volume was created but could not be mounted (%@). Mount or delete it from volume management."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La volumo kreiĝis sed ne eblis munti ĝin (%@). Montu aŭ forigu ĝin en la voluma administrado."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El volumen se creó pero no se pudo montar (%@). Móntalo o elimínalo desde la gestión de volúmenes."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le volume a été créé mais n’a pas pu être monté (%@). Montez-le ou supprimez-le depuis la gestion des volumes."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम बन गया लेकिन माउंट नहीं हो सका (%@)। इसे वॉल्यूम प्रबंधन से माउंट या हटा सकते हैं।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume dibuat tetapi tidak dapat dipasang (%@). Pasang atau hapus dari manajemen volume."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il volume è stato creato ma non è stato possibile montarlo (%@). Montalo o eliminalo dalla gestione volumi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームは作成されましたが、マウントできませんでした（%@）。ボリューム管理からマウントまたは削除できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨이 생성되었지만 마운트하지 못했습니다(%@). 볼륨 관리에서 마운트하거나 삭제할 수 있습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het volume is aangemaakt maar kon niet worden gekoppeld (%@). Koppel of verwijder het via volumebeheer."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wolumen został utworzony, ale nie udało się go zamontować (%@). Zamontuj go lub usuń w zarządzaniu wolumenami."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O volume foi criado mas não pôde ser montado (%@). Monte-o ou apague-o na gestão de volumes."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Том создан, но подключить его не удалось (%@). Подключите или удалите его в управлении томами."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สร้างโวลุ่มแล้วแต่ไม่สามารถเมานต์ได้ (%@) คุณสามารถเมานต์หรือลบได้จากตัวจัดการโวลุ่ม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birim oluşturuldu ancak bağlanamadı (%@). Birim yönetiminden bağlayabilir veya silebilirsiniz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ổ đã được tạo nhưng không thể gắn kết (%@). Hãy gắn kết hoặc xóa trong phần quản lý ổ."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷已创建，但未能挂载（%@）。可在卷管理中重新挂载或删除。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷宗已建立，但未能掛載（%@）。可在卷宗管理重新掛載或刪除。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷已创建，但未能挂载（%@）。可在卷管理中重新挂载或删除。"
+          }
+        }
+      }
+    },
+    "卷仍处于挂载状态（%@）。请先在 Finder 中退出正在使用它的应用。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا تزال وحدة التخزين مركبة (%@). أنهِ أولاً التطبيقات التي تستخدمها في Finder."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠑ ⠦⠕⠇⠥⠍⠑ ⠊⠎ ⠎⠞⠊⠇⠇ ⠍⠕⠥⠝⠞⠑⠙ ⠐⠣%@⠐⠜⠲ ⠠⠟⠥⠊⠞ ⠁⠏⠏⠎ ⠥⠎⠊⠝⠛ ⠊⠞ ⠊⠝ ⠠⠋⠊⠝⠙⠑⠗ ⠋⠊⠗⠎⠞⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Volume ist weiterhin eingehängt (%@). Beende zuerst die Apps, die es im Finder verwenden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The volume is still mounted (%@). Quit apps using it in Finder first."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La volumo ankoraŭ estas muntita (%@). Unue fermu la programojn uzantajn ĝin en Finder."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El volumen sigue montado (%@). Cierra primero las apps que lo usan en el Finder."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le volume est toujours monté (%@). Quittez d’abord les apps qui l’utilisent dans le Finder."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम अभी भी माउंट है (%@)। पहले Finder में इसका उपयोग करने वाले ऐप बंद करें।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume masih terpasang (%@). Keluar dulu dari aplikasi yang memakainya di Finder."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il volume è ancora montato (%@). Chiudi prima le app che lo usano nel Finder."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームはまだマウントされています（%@）。Finder で使用中のアプリを先に終了してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨이 아직 마운트되어 있습니다(%@). Finder에서 이 볼륨을 사용하는 앱을 먼저 종료하십시오."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het volume is nog gekoppeld (%@). Sluit eerst de apps die het in de Finder gebruiken."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wolumen jest nadal zamontowany (%@). Najpierw zamknij aplikacje używające go w Finderze."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O volume continua montado (%@). Feche primeiro as apps que o utilizam no Finder."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Том всё ещё подключён (%@). Сначала закройте приложения, использующие его в Finder."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โวลุ่มยังคงเมานต์อยู่ (%@) โปรดออกจากแอปที่ใช้งานโวลุ่มนี้ใน Finder ก่อน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birim hâlâ bağlı (%@). Önce Finder’da onu kullanan uygulamalardan çıkın."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ổ vẫn đang được gắn kết (%@). Hãy thoát các ứng dụng đang dùng ổ trong Finder trước."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷仍处于挂载状态（%@）。请先在 Finder 中退出正在使用它的应用。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷宗仍處於掛載狀態（%@）。請先在 Finder 中結束正在使用它的應用程式。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷仍处于挂载状态（%@）。请先在 Finder 中退出正在使用它的应用。"
+          }
+        }
+      }
+    },
+    "卷身份与记录不一致（%@），已停止操作。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هوية وحدة التخزين لا تطابق السجل (%@). تم إيقاف العملية."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠑ ⠦⠕⠇⠥⠍⠑ ⠊⠙⠑⠝⠞⠊⠞⠽ ⠙⠕⠑⠎ ⠝⠕⠞ ⠍⠁⠞⠉⠓ ⠞⠓⠑ ⠗⠑⠉⠕⠗⠙ ⠐⠣%@⠐⠜⠲ ⠠⠞⠓⠑ ⠕⠏⠑⠗⠁⠞⠊⠕⠝ ⠺⠁⠎ ⠎⠞⠕⠏⠏⠑⠙⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Volume-Identität stimmt nicht mit dem Eintrag überein (%@). Der Vorgang wurde beendet."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The volume identity does not match the record (%@). The operation was stopped."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La identeco de la volumo ne kongruas kun la registro (%@). La operacio haltis."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La identidad del volumen no coincide con el registro (%@). La operación se detuvo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’identité du volume ne correspond pas à l’enregistrement (%@). L’opération a été arrêtée."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम की पहचान रिकॉर्ड से मेल नहीं खाती (%@)। कार्रवाई रोक दी गई।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identitas volume tidak cocok dengan catatan (%@). Operasi dihentikan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’identità del volume non corrisponde al record (%@). L’operazione è stata interrotta."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームの識別情報が記録と一致しません（%@）。操作を中止しました。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨 ID가 기록과 일치하지 않습니다(%@). 작업을 중단했습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De identiteit van het volume komt niet overeen met de registratie (%@). De bewerking is gestopt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tożsamość wolumenu nie zgadza się z zapisem (%@). Operacja została zatrzymana."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A identidade do volume não corresponde ao registo (%@). A operação foi interrompida."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Идентификатор тома не совпадает с записью (%@). Операция остановлена."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อมูลระบุโวลุ่มไม่ตรงกับบันทึก (%@) การดำเนินการถูกหยุด"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birim kimliği kayıtla eşleşmiyor (%@). İşlem durduruldu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danh tính ổ không khớp với bản ghi (%@). Thao tác đã dừng."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷身份与记录不一致（%@），已停止操作。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷宗身分與記錄不一致（%@），已停止操作。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷身份与记录不一致（%@），已停止操作。"
+          }
+        }
+      }
+    },
+    "卷内仍有数据（例如 %@），已取消删除。请先在 Finder 中处理这些文件。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا تزال وحدة التخزين تحتوي على بيانات (مثل %@)، لذلك تم إلغاء الحذف. تعامل مع هذه الملفات في Finder أولاً."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠑ ⠦⠕⠇⠥⠍⠑ ⠎⠞⠊⠇⠇ ⠉⠕⠝⠞⠁⠊⠝⠎ ⠙⠁⠞⠁ ⠐⠣⠋⠕⠗ ⠑⠭⠁⠍⠏⠇⠑ %@⠐⠜⠂ ⠎⠕ ⠙⠑⠇⠑⠞⠊⠕⠝ ⠺⠁⠎ ⠉⠁⠝⠉⠑⠇⠇⠑⠙⠲ ⠠⠓⠁⠝⠙⠇⠑ ⠞⠓⠑⠎⠑ ⠋⠊⠇⠑⠎ ⠊⠝ ⠠⠋⠊⠝⠙⠑⠗ ⠋⠊⠗⠎⠞⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Volume enthält noch Daten (zum Beispiel %@), daher wurde das Löschen abgebrochen. Behandele diese Dateien zuerst im Finder."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The volume still contains data (for example %@), so deletion was cancelled. Handle these files in Finder first."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La volumo ankoraŭ enhavas datumojn (ekzemple %@), do la forigo nuliĝis. Unue pritraktu ĉi tiujn dosierojn en Finder."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El volumen todavía contiene datos (por ejemplo %@), así que se canceló la eliminación. Gestiona estos archivos en el Finder primero."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le volume contient encore des données (par exemple %@), la suppression a donc été annulée. Gérez ces fichiers dans le Finder d’abord."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वॉल्यूम में अभी भी डेटा है (उदाहरण: %@), इसलिए हटाना रद्द कर दिया गया। पहले Finder में इन फ़ाइलों को संभालें।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume masih berisi data (misalnya %@), jadi penghapusan dibatalkan. Tangani file ini di Finder terlebih dahulu."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il volume contiene ancora dati (ad esempio %@), quindi l’eliminazione è stata annullata. Gestisci prima questi file nel Finder."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームにまだデータがあります（例：%@）。削除を中止しました。先に Finder でこれらのファイルを処理してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "볼륨에 아직 데이터가 있습니다(예: %@). 삭제를 취소했습니다. Finder에서 먼저 이 파일들을 처리하십시오."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het volume bevat nog gegevens (bijvoorbeeld %@), dus verwijderen is geannuleerd. Behandel deze bestanden eerst in de Finder."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wolumen nadal zawiera dane (na przykład %@), więc usuwanie anulowano. Najpierw zajmij się tymi plikami w Finderze."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O volume ainda contém dados (por exemplo %@), pelo que a eliminação foi cancelada. Trate destes ficheiros no Finder primeiro."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На томе ещё есть данные (например, %@), поэтому удаление отменено. Сначала разберитесь с этими файлами в Finder."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โวลุ่มยังมีข้อมูลอยู่ (เช่น %@) จึงยกเลิกการลบ โปรดจัดการไฟล์เหล่านี้ใน Finder ก่อน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birimde hâlâ veri var (örneğin %@), bu nedenle silme iptal edildi. Önce bu dosyaları Finder’da ele alın."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ổ vẫn còn dữ liệu (ví dụ %@), nên thao tác xóa đã bị hủy. Hãy xử lý các tệp này trong Finder trước."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷内仍有数据（例如 %@），已取消删除。请先在 Finder 中处理这些文件。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷宗內仍有資料（例如 %@），已取消刪除。請先在 Finder 中處理這些檔案。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷内仍有数据（例如 %@），已取消删除。请先在 Finder 中处理这些文件。"
+          }
+        }
+      }
+    },
+    "卷删除后仍能被检测到（%@），请到“磁盘工具”中确认。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يزال يتم اكتشاف وحدة التخزين بعد الحذف (%@). تحقق في «أداة القرص»."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠑ ⠦⠕⠇⠥⠍⠑ ⠊⠎ ⠎⠞⠊⠇⠇ ⠙⠑⠞⠑⠉⠞⠑⠙ ⠁⠋⠞⠑⠗ ⠙⠑⠇⠑⠞⠊⠕⠝ ⠐⠣%@⠐⠜⠲ ⠠⠉⠕⠝⠋⠊⠗⠍ ⠊⠝ ⠠⠙⠊⠎⠅ ⠠⠥⠞⠊⠇⠊⠞⠽⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Volume wird nach dem Löschen noch erkannt (%@). Bestätige im Festplattendienstprogramm."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The volume is still detected after deletion (%@). Confirm in Disk Utility."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La volumo ankoraŭ detektiĝas post forigo (%@). Konfirmu en «Diskutilo»."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El volumen todavía se detecta tras la eliminación (%@). Confírmalo en Utilidad de Discos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le volume est encore détecté après la suppression (%@). Vérifiez dans Utilitaire de disque."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "हटाने के बाद भी वॉल्यूम पता चल रहा है (%@)। ‘डिस्क यूटिलिटी’ में पुष्टि करें।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume masih terdeteksi setelah dihapus (%@). Konfirmasi di ‘Utilitas Disk’."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il volume viene ancora rilevato dopo l’eliminazione (%@). Verifica in Utility Disco."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除後もボリュームが検出されています（%@）。「ディスクユーティリティ」で確認してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "삭제 후에도 볼륨이 감지됩니다(%@). ‘디스크 유틸리티’에서 확인하십시오."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het volume wordt na verwijderen nog gedetecteerd (%@). Controleer in Schijfhulpprogramma."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wolumen jest nadal wykrywany po usunięciu (%@). Potwierdź w Narzędziu dyskowym."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O volume ainda é detetado após a eliminação (%@). Confirme em Utilitário de Disco."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Том всё ещё обнаруживается после удаления (%@). Проверьте в «Дисковой утилите»."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังตรวจพบโวลุ่มหลังการลบ (%@) โปรดยืนยันใน ‘ยูทิลิตี้ดิสก์’"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birim silindikten sonra hâlâ algılanıyor (%@). ‘Disk İzlencesi’nde doğrulayın."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ổ vẫn được phát hiện sau khi xóa (%@). Hãy xác nhận trong “Tiện ích đĩa”."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷删除后仍能被检测到（%@），请到“磁盘工具”中确认。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷宗刪除後仍能被偵測到（%@），請到「磁碟工具程式」中確認。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卷删除后仍能被检测到（%@），请到“磁盘工具”中确认。"
+          }
+        }
+      }
+    },
+    "APFS 卷记录无法读取，记录文件已保留，未继续更改。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذرت قراءة سجل وحدات تخزين APFS. تم الاحتفاظ بالملف ولم يتم إجراء أي تغيير."
+          }
+        },
+        "br" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⠠⠞⠓⠑ ⠠⠁⠠⠏⠠⠋⠠⠎ ⠦⠕⠇⠥⠍⠑ ⠗⠑⠉⠕⠗⠙ ⠉⠕⠥⠇⠙ ⠝⠕⠞ ⠃⠑ ⠗⠑⠁⠙⠲ ⠠⠞⠓⠑ ⠋⠊⠇⠑ ⠺⠁⠎ ⠏⠗⠑⠎⠑⠗⠦⠑⠙ ⠁⠝⠙ ⠝⠕ ⠉⠓⠁⠝⠛⠑ ⠺⠁⠎ ⠍⠁⠙⠑⠲"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der APFS-Volume-Eintrag konnte nicht gelesen werden. Die Datei wurde erhalten und es wurde nichts geändert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The APFS volume record could not be read. The file was preserved and no change was made."
+          }
+        },
+        "eo" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La APFS-voluma registro ne legeblis. La dosiero konserviĝis kaj nenio ŝanĝiĝis."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo leer el registro de volúmenes APFS. El archivo se conservó y no se hizo ningún cambio."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’enregistrement des volumes APFS n’a pas pu être lu. Le fichier a été conservé et aucune modification n’a été apportée."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS वॉल्यूम रिकॉर्ड पढ़ा नहीं जा सका। फ़ाइल सुरक्षित रखी गई है और कोई बदलाव नहीं किया गया।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catatan volume APFS tidak dapat dibaca. File dipertahankan dan tidak ada perubahan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile leggere il record dei volumi APFS. Il file è stato conservato e non è stata apportata alcuna modifica."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS ボリュームの記録を読み取れませんでした。ファイルは保持され、変更は行われていません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS 볼륨 기록을 읽을 수 없습니다. 파일은 보존되었으며 변경되지 않았습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De APFS-volumeregistratie kon niet worden gelezen. Het bestand is bewaard en er is niets gewijzigd."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się odczytać zapisu wolumenów APFS. Plik zachowano i nie wprowadzono zmian."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível ler o registo de volumes APFS. O ficheiro foi preservado e nada foi alterado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось прочитать запись томов APFS. Файл сохранён, изменения не вносились."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถอ่านบันทึกโวลุ่ม APFS ได้ ไฟล์ถูกเก็บไว้และไม่มีการเปลี่ยนแปลง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS birim kaydı okunamadı. Dosya korundu ve hiçbir değişiklik yapılmadı."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể đọc bản ghi ổ APFS. Tệp đã được giữ nguyên và không có thay đổi nào."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS 卷记录无法读取，记录文件已保留，未继续更改。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS 卷宗記錄無法讀取，記錄檔案已保留，未繼續變更。"
+          }
+        },
+        "zh-martian" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APFS 卷记录无法读取，记录文件已保留，未继续更改。"
+          }
+        }
+      }
+    },
     "保存" : {
       "localizations" : {
         "ar" : {

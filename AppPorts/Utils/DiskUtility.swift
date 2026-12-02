@@ -469,6 +469,63 @@ struct DiskUtility: Sendable {
         try await creationContainer(reference).uuid
     }
 
+    /// 卷创建入口用的容器快照：容量、已有卷名与物理成员。
+    ///
+    /// 调用方据此排除内置盘、检测同名卷，并在建卷前记录容器身份。
+    struct APFSContainerSnapshot: Equatable, Sendable {
+        let reference: String
+        let uuid: String
+        let totalBytes: Int64?
+        let freeBytes: Int64?
+        let volumeNames: [String]
+        let physicalStoreDevices: [String]
+    }
+
+    /// 一块物理盘的展示信息。容器是 synthesized 设备，用户要认的是它下面那块真盘。
+    struct PhysicalMediaInfo: Equatable, Sendable {
+        let deviceIdentifier: String
+        let mediaName: String?
+        let busProtocol: String?
+        let totalBytes: Int64?
+    }
+
+    /// 读取物理整盘的产品名与容量。只用于展示；失败不阻塞建卷，调用方自行回退。
+    func physicalMediaInfo(for device: String) async -> PhysicalMediaInfo? {
+        guard let plist = try? await runPlist(["info", "-plist", device]) else { return nil }
+        let name = (plist["MediaName"] as? String)?.trimmingCharacters(in: .whitespacesAndNewlines)
+        return PhysicalMediaInfo(
+            deviceIdentifier: device,
+            mediaName: (name?.isEmpty == false) ? name : nil,
+            busProtocol: plist["BusProtocol"] as? String,
+            totalBytes: (plist["TotalSize"] as? NSNumber)?.int64Value
+        )
+    }
+
+    func apfsContainerSnapshots() async throws -> [APFSContainerSnapshot] {
+        let plist = try await runPlist(["apfs", "list", "-plist"])
+        guard let containers = plist["Containers"] as? [[String: Any]] else {
+            throw Failure.unexpectedOutput(command: "diskutil apfs list", output: "Missing container inventory")
+        }
+        return try containers.map { value in
+            guard let reference = value["ContainerReference"] as? String, !reference.isEmpty,
+                  let uuid = value["APFSContainerUUID"] as? String, !uuid.isEmpty,
+                  let volumes = value["Volumes"] as? [[String: Any]] else {
+                throw Failure.unexpectedOutput(command: "diskutil apfs list", output: "Invalid container inventory")
+            }
+            let stores = (value["PhysicalStores"] as? [[String: Any]] ?? [])
+                .compactMap { $0["DeviceIdentifier"] as? String }
+            let names = volumes.compactMap { $0["Name"] as? String }
+            return APFSContainerSnapshot(
+                reference: reference,
+                uuid: uuid.uppercased(),
+                totalBytes: (value["CapacityCeiling"] as? NSNumber)?.int64Value,
+                freeBytes: (value["CapacityFree"] as? NSNumber)?.int64Value,
+                volumeNames: names,
+                physicalStoreDevices: stores
+            )
+        }
+    }
+
     private func creationContainer(_ reference: String) async throws -> CreationContainer {
         let arguments = ["apfs", "list", "-plist", reference]
         let plist = try await runPlist(arguments)
@@ -628,6 +685,43 @@ struct DiskUtility: Sendable {
         let options = ["-mountOptions", requireOwnership ? "owners" : "noowners"]
         _ = try await run(["mount"] + (readOnly ? ["readOnly"] : [])
             + ["nobrowse", "-mountPoint", mountPoint.path] + options + [volume])
+    }
+
+    /// 挂到系统默认位置（`/Volumes/<卷名>`）并保留磁盘工具的常规选项。
+    ///
+    /// 与容器数据卷一致显式使用 `noowners`：owners 挂载会把新卷根暴露成 root 的 0755，
+    /// 普通用户无法写入。用户自建的应用库卷要在 Finder 里可见，所以不加 `nobrowse`。
+    /// 实际挂载点由调用方随后用 `volumeInfo` 读取，不在这里假定路径。
+    func mountAtDefaultLocation(_ volume: String) async throws {
+        _ = try await run(["mount", "-mountOptions", "noowners", volume])
+    }
+
+    /// 删除一个已确认由 AppPorts 创建、且卷内只剩系统条目的卷。
+    ///
+    /// 调用方必须先完成"卷为空"的判断。这里只保证身份与挂载状态：解析 UUID 对应的设备，
+    /// 每次尝试（含提权前）重新核对 UUID、APFS 类型与未挂载状态，绝不按名字删除。
+    func deleteEmptyManagedVolume(_ volumeUUID: String) async throws {
+        let resolved = try await volumeInfo(for: volumeUUID)
+        let device = resolved.deviceIdentifier
+        func requireDeletable(_ info: VolumeInfo) throws {
+            guard info.isAPFS,
+                  info.volumeUUID?.caseInsensitiveCompare(volumeUUID) == .orderedSame,
+                  (info.mountPoint?.isEmpty ?? true) else {
+                throw Failure.unexpectedOutput(command: "diskutil info",
+                    output: "Managed APFS volume identity or mount state changed for \(volumeUUID)")
+            }
+            guard info.deviceIdentifier == device else {
+                throw Failure.unexpectedOutput(command: "diskutil info",
+                    output: "Managed APFS volume device changed for \(volumeUUID)")
+            }
+        }
+        try requireDeletable(resolved)
+        _ = try await run(["apfs", "deleteVolume", device], beforeAttempt: {
+            try requireDeletable(try await volumeInfo(for: volumeUUID))
+        }, administratorFallback: { administrator in
+            try administrator(Self.diskutilPath, ["apfs", "deleteVolume", device])
+        })
+        APFSVolumeEncryption.removeSavedPassphrase(for: volumeUUID)
     }
 
     /// Explicit restore only. Keep Finder/safety flags while enabling real ownership.

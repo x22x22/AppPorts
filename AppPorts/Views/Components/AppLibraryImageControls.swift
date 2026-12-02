@@ -114,8 +114,16 @@ struct AppLibraryImageControls: View {
     var onChooseLocation: (() -> Void)? = nil
     var hasLocation = false
     @ObservedObject private var controller = AppLibraryImageController.shared
+    @ObservedObject private var apfs = APFSVolumeController.shared
     @ObservedObject private var operations = AppOperationState.shared
     @State private var showsCreation = false
+    @State private var pendingAlert: PendingAlert?
+
+    private struct PendingAlert: Identifiable {
+        let id = UUID()
+        let title: String
+        let message: String
+    }
 
     var body: some View {
         Menu {
@@ -130,6 +138,17 @@ struct AppLibraryImageControls: View {
             Button("打开已有映像…".localized) { openImage() }
             if controller.record != nil {
                 Button("重新挂载映像".localized) { controller.remount(onReady: onReady) }
+            }
+            Divider()
+            // 外置盘上的卷与映像是两条并列路径，入口都留在这一层菜单里。
+            Button("创建 APFS 卷".localized) {
+                apfs.reloadRecords()
+                apfs.requestCreation()
+            }
+            if !apfs.records.isEmpty {
+                Section("AppPorts 创建的卷".localized) {
+                    ForEach(apfs.records) { record in volumeMenu(record) }
+                }
             }
         } label: {
             if controller.isWorking {
@@ -157,17 +176,76 @@ struct AppLibraryImageControls: View {
                 controller.create(directory: directory, name: name, capacityGiB: capacity, onReady: onReady)
             }
         }
-        .alert("磁盘映像".localized, isPresented: Binding(
-            get: { controller.errorMessage != nil },
-            set: { if !$0 { controller.errorMessage = nil } }
+        .sheet(isPresented: $apfs.showsCreation) {
+            APFSVolumeCreationSheet(containers: apfs.containers,
+                                    isLoading: apfs.isLoadingContainers,
+                                    reload: { apfs.reloadContainers() }) { container, name in
+                apfs.showsCreation = false
+                apfs.create(name: name, in: container, onReady: onReady)
+            }
+        }
+        .confirmationDialog("删除卷".localized,
+            isPresented: Binding(get: { apfs.pendingDeletion != nil },
+                                 set: { if !$0 { apfs.pendingDeletion = nil } }),
+            presenting: apfs.pendingDeletion) { record in
+            Button("删除卷".localized, role: .destructive) {
+                apfs.pendingDeletion = nil
+                apfs.delete(record)
+            }
+            Button("取消".localized, role: .cancel) { apfs.pendingDeletion = nil }
+        } message: { record in
+            Text(String(format: "将永久删除卷「%@」及其上的所有数据，此操作无法撤销。".localized, record.name))
+        }
+        .alert(pendingAlert?.title ?? "", isPresented: Binding(
+            get: { pendingAlert != nil },
+            set: { if !$0 { pendingAlert = nil } }
         )) {
-            Button("好".localized, role: .cancel) { controller.errorMessage = nil }
+            Button("好".localized, role: .cancel) { pendingAlert = nil }
         } message: {
-            Text(controller.errorMessage ?? "")
+            Text(pendingAlert?.message ?? "")
+        }
+        // 两个控制器各自报告错误，合到同一个 alert，避免后加的修饰符覆盖先加的。
+        .onChange(of: controller.errorMessage) { value in
+            guard let value else { return }
+            pendingAlert = PendingAlert(title: "磁盘映像".localized, message: value)
+            controller.errorMessage = nil
+        }
+        .onChange(of: apfs.errorMessage) { value in
+            guard let value else { return }
+            pendingAlert = PendingAlert(title: "APFS 卷".localized, message: value)
+            apfs.errorMessage = nil
         }
         .task {
             guard ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] == nil else { return }
             controller.restoreIfSelected(onReady: onReady)
+            apfs.reloadRecords()
+            await apfs.reloadStates()
+        }
+        .onReceive(NSWorkspace.shared.notificationCenter.publisher(for: NSWorkspace.didMountNotification)) { _ in
+            Task { await apfs.reloadStates() }
+        }
+        .onReceive(NSWorkspace.shared.notificationCenter.publisher(for: NSWorkspace.didUnmountNotification)) { _ in
+            Task { await apfs.reloadStates() }
+        }
+    }
+
+    /// AppPorts 自己创建的卷：重新挂载、卸载或删除。身份按 UUID 核对，不按卷名。
+    @ViewBuilder
+    private func volumeMenu(_ record: APFSVolumeRecord) -> some View {
+        Menu(record.name) {
+            switch apfs.state(of: record) {
+            case .mounted(let url)?:
+                Text(url.path)
+                Button("卸载卷".localized) { apfs.unmount(record) }
+            case .unmounted?:
+                Button("挂载卷".localized) { apfs.mount(record, onReady: onReady) }
+            case .unavailable?:
+                Text("未找到该卷（磁盘可能未连接）".localized)
+            case nil:
+                Text("正在检查卷状态…".localized)
+            }
+            Divider()
+            Button("删除卷".localized, role: .destructive) { apfs.pendingDeletion = record }
         }
     }
 

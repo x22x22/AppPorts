@@ -12,6 +12,22 @@ The external drive becomes the real storage location for moved apps or data. Sta
 
 You do not need to reformat a whole disk merely to move an ordinary app. If its format is unsuitable for container data, choose another destination, store apps inside an app library image, or keep container data local. See [data migration methods](/docs/datamigrae/baseinfo).
 
+## Use an APFS volume as the app library {#apfs-volume-library}
+
+When the external disk is already APFS, you can create a volume in its container and use it as the external app library. The volume shares free space with the disk, needs no capacity value, and is not preallocated: as long as the disk has space, the volume keeps growing.
+
+1. Choose "Create APFS Volume" from the target storage menu.
+2. Pick the external disk, enter a volume name (the default is `AppPorts`), and click "Create and Use".
+3. AppPorts verifies that exactly this one volume was created and treats its UUID as the identity; it then mounts the volume at `/Volumes/<name>` with ownership checks disabled so the library stays writable, and selects it as the target storage.
+
+The volume then appears under "Volumes Created by AppPorts" in the target storage menu, where it can be remounted or unmounted. Deletion is offered only for volumes AppPorts created whose root holds no data: if any file remains, the deletion is refused with the entries listed, and you need to handle them in Finder first.
+
+Keep these boundaries in mind:
+
+- **Local disks only**: a volume belongs to its disk's APFS container, so it cannot live on an SMB share or travel between Macs the way an image can.
+- **No quota**: volumes in the same container share space, so one filling up affects the others; if you need a hard ceiling, create the volume in Disk Utility and set a quota.
+- **Not encrypted yet**: AppPorts creates unencrypted volumes only.
+
 ## Use an APFS app library image {#app-library-image}
 
 From the `…` menu beside Destination Storage in the sidebar, you can use an APFS sparse bundle disk image (`.sparsebundle`) as your external app library. It grows according to actual written data and works on mounted SMB shares or external drives such as exFAT:
