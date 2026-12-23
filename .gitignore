@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+
+# Swift Package Manager
+.build/
+
+# Node.js
+User_docs/node_modules/
+
+# Local development notes
+/docs/
+
+# Other
+*.xcscmblueprint
+.claude/settings.json
+.kilo/
+.momocode/
+.omo/
+.mimocode/plans/1782222306653-lucky-otter.md
+.superpowers
+design/UI-VI-GUIDELINES.md
+.codex/config.toml
+.workbuddy/
+/script/package_dmg.sh
+/tmp/

@@ -1,0 +1,62 @@
+{
+  "sponsorPage": "https://docs-appports.shimoko.com/docs/sponsor",
+  "qrCode": "https://docs-appports.shimoko.com/thanks.jpg",
+  "currency": "CNY",
+  "updatedAt": "2026-12-22T00:00:00Z",
+  "sponsors": [
+    {
+      "name": "师杀",
+      "link": "https://space.bilibili.com/396481888",
+      "amount": 350,
+      "date": "2026-09-16"
+    },
+    {
+      "name": "符华",
+      "link": "",
+      "amount": 1.60,
+      "date": "2026-09-28"
+    },
+    {
+      "name": "VC",
+      "link": "",
+      "amount": 18.80,
+      "date": "2026-09-30"
+    },
+    {
+      "name": "zed",
+      "link": "",
+      "amount": 50,
+      "date": "2026-10-05"
+    },
+    {
+      "name": "ฅฅฅฅ",
+      "link": "",
+      "amount": 10,
+      "date": "2026-10-20"
+    },
+    {
+      "name": "南极风🔒🔐（唐山锁之家）",
+      "link": "",
+      "amount": 1,
+      "date": "2026-10-24",
+      "message": "好软件"
+    }
+  ],
+  "anonymousSponsors": [
+    {
+      "message": "谢谢[爱心][玫瑰]",
+      "amount": 1,
+      "date": "2026-10-25"
+    },
+    {
+      "message": "🎂",
+      "amount": 100,
+      "date": "2026-11-20"
+    },
+    {
+      "message": "非常好用",
+      "amount": 10,
+      "date": "2026-11-23"
+    }
+  ]
+}

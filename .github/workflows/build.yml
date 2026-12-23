@@ -1,0 +1,174 @@
+name: PR Checks
+
+on:
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  DEVELOPER_DIR: /Applications/Xcode.app/Contents/Developer
+
+jobs:
+  changes:
+    name: Detect App Changes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run_app: ${{ steps.filter.outputs.run_app }}
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Classify Changed Files
+        id: filter
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "run_app=true" >> "$GITHUB_OUTPUT"
+          else
+            bash .github/scripts/detect-app-changes.sh pr \
+              "${{ github.event.pull_request.base.sha }}" \
+              "${{ github.event.pull_request.head.sha }}" >> "$GITHUB_OUTPUT"
+          fi
+
+  pr-smoke:
+    name: PR Smoke Check
+    needs: changes
+    if: ${{ github.event_name == 'workflow_dispatch' || needs.changes.outputs.run_app == 'true' }}
+    runs-on: macos-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout Repository
+        id: checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Prepare CI Environment
+        id: environment
+        run: |
+          mkdir -p "$RUNNER_TEMP/appports-ci-results"
+          printf 'CI_DERIVED_DATA_PATH=%s\nCI_RESULTS_DIR=%s\n' \
+            "$RUNNER_TEMP/appports-derived-data" \
+            "$RUNNER_TEMP/appports-ci-results" >> "$GITHUB_ENV"
+          {
+            sw_vers
+            xcodebuild -version
+            uname -m
+          } 2>&1 | tee "$RUNNER_TEMP/appports-ci-results/environment.log"
+
+      - name: Build App
+        id: release_build
+        run: bash .github/scripts/run-xcode-check.sh release
+
+      - name: Publish Check Summary
+        if: ${{ always() && !cancelled() }}
+        run: |
+          if [[ ! -f .github/scripts/summarize-checks.sh ]]; then
+            printf 'Check summary unavailable: checkout did not provide the summary script (checkout: %s).\n' \
+              '${{ steps.checkout.outcome }}' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          bash .github/scripts/summarize-checks.sh \
+            'Repository checkout' '${{ steps.checkout.outcome }}' \
+            'Build environment' '${{ steps.environment.outcome }}' \
+            'Release build' '${{ steps.release_build.outcome }}'
+
+      - name: Upload Build Diagnostics
+        if: ${{ always() && !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: PR-Smoke-Diagnostics
+          path: ${{ runner.temp }}/appports-ci-results/
+          if-no-files-found: ignore
+          retention-days: 5
+
+  tests-advisory:
+    name: Tests (Advisory)
+    needs: changes
+    if: ${{ github.event_name == 'workflow_dispatch' || needs.changes.outputs.run_app == 'true' }}
+    runs-on: macos-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout Repository
+        id: checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Prepare CI Environment
+        id: environment
+        run: |
+          mkdir -p "$RUNNER_TEMP/appports-ci-results"
+          printf 'CI_DERIVED_DATA_PATH=%s\nCI_RESULTS_DIR=%s\n' \
+            "$RUNNER_TEMP/appports-derived-data" \
+            "$RUNNER_TEMP/appports-ci-results" >> "$GITHUB_ENV"
+          {
+            sw_vers
+            xcodebuild -version
+            uname -m
+          } 2>&1 | tee "$RUNNER_TEMP/appports-ci-results/environment.log"
+
+      - name: Prepare Test Bundle
+        id: prepare_tests
+        continue-on-error: true
+        run: bash .github/scripts/run-xcode-check.sh prepare-tests
+
+      - name: Run Regression Tests
+        id: regression_tests
+        if: ${{ !cancelled() && steps.prepare_tests.outcome == 'success' }}
+        continue-on-error: true
+        run: bash .github/scripts/run-xcode-check.sh regression
+
+      - name: Run Process Timing Tests
+        id: process_tests
+        if: ${{ !cancelled() && steps.prepare_tests.outcome == 'success' }}
+        continue-on-error: true
+        run: bash .github/scripts/run-xcode-check.sh process
+
+      - name: Run Localization Audit
+        id: localization_audit
+        if: ${{ !cancelled() && steps.prepare_tests.outcome == 'success' }}
+        continue-on-error: true
+        run: bash .github/scripts/run-xcode-check.sh localization
+
+      - name: Publish Advisory Summary
+        if: ${{ always() && !cancelled() }}
+        run: |
+          if [[ ! -f .github/scripts/summarize-checks.sh ]]; then
+            printf 'Check summary unavailable: checkout did not provide the summary script (checkout: %s).\n' \
+              '${{ steps.checkout.outcome }}' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          bash .github/scripts/summarize-checks.sh \
+            'Repository checkout' '${{ steps.checkout.outcome }}' \
+            'Build environment' '${{ steps.environment.outcome }}' \
+            'Prepare test bundle (advisory)' '${{ steps.prepare_tests.outcome }}' \
+            'Regression tests (advisory)' '${{ steps.regression_tests.outcome }}' \
+            'Process timing tests (advisory)' '${{ steps.process_tests.outcome }}' \
+            'Localization audit (advisory)' '${{ steps.localization_audit.outcome }}'
+
+      - name: Upload Test Diagnostics
+        if: ${{ always() && !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: PR-Test-Diagnostics
+          path: ${{ runner.temp }}/appports-ci-results/
+          if-no-files-found: ignore
+          retention-days: 5

@@ -1,0 +1,228 @@
+name: Post-merge Validation
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  DEVELOPER_DIR: /Applications/Xcode.app/Contents/Developer
+
+jobs:
+  changes:
+    name: Detect App Changes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run_app: ${{ steps.filter.outputs.run_app }}
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Classify Changed Files
+        id: filter
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "run_app=true" >> "$GITHUB_OUTPUT"
+          else
+            bash .github/scripts/detect-app-changes.sh push \
+              "${{ github.event.before }}" \
+              "${{ github.sha }}" >> "$GITHUB_OUTPUT"
+          fi
+
+  tests:
+    name: Post-merge Tests
+    needs: changes
+    if: ${{ github.event_name == 'workflow_dispatch' || needs.changes.outputs.run_app == 'true' }}
+    runs-on: macos-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout Repository
+        id: checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Prepare CI Environment
+        id: environment
+        run: |
+          mkdir -p "$RUNNER_TEMP/appports-ci-results"
+          printf 'CI_DERIVED_DATA_PATH=%s\nCI_RESULTS_DIR=%s\n' \
+            "$RUNNER_TEMP/appports-derived-data" \
+            "$RUNNER_TEMP/appports-ci-results" >> "$GITHUB_ENV"
+          {
+            sw_vers
+            xcodebuild -version
+            uname -m
+          } 2>&1 | tee "$RUNNER_TEMP/appports-ci-results/environment.log"
+
+      - name: Prepare Test Bundle
+        id: prepare_tests
+        run: bash .github/scripts/run-xcode-check.sh prepare-tests
+
+      - name: Run Regression Tests
+        id: regression_tests
+        run: bash .github/scripts/run-xcode-check.sh regression
+
+      - name: Run Process Timing Tests
+        id: process_tests
+        if: ${{ !cancelled() && steps.prepare_tests.outcome == 'success' }}
+        run: bash .github/scripts/run-xcode-check.sh process
+
+      - name: Run Localization Audit (Advisory)
+        id: localization_audit
+        if: ${{ !cancelled() && steps.prepare_tests.outcome == 'success' }}
+        continue-on-error: true
+        run: bash .github/scripts/run-xcode-check.sh localization
+
+      - name: Publish Validation Summary
+        if: ${{ always() && !cancelled() }}
+        run: |
+          if [[ ! -f .github/scripts/summarize-checks.sh ]]; then
+            printf 'Check summary unavailable: checkout did not provide the summary script (checkout: %s).\n' \
+              '${{ steps.checkout.outcome }}' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          bash .github/scripts/summarize-checks.sh \
+            'Repository checkout' '${{ steps.checkout.outcome }}' \
+            'Build environment' '${{ steps.environment.outcome }}' \
+            'Prepare test bundle' '${{ steps.prepare_tests.outcome }}' \
+            'Regression tests' '${{ steps.regression_tests.outcome }}' \
+            'Process timing tests' '${{ steps.process_tests.outcome }}' \
+            'Localization audit (advisory)' '${{ steps.localization_audit.outcome }}'
+
+      - name: Upload Validation Diagnostics
+        if: ${{ always() && !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: Post-Merge-Diagnostics
+          path: ${{ runner.temp }}/appports-ci-results/
+          if-no-files-found: ignore
+          retention-days: 5
+
+  release:
+    name: Post-merge Release Build
+    needs: changes
+    if: ${{ github.event_name == 'workflow_dispatch' || needs.changes.outputs.run_app == 'true' }}
+    runs-on: macos-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout Repository
+        id: checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Prepare CI Environment
+        id: environment
+        run: |
+          mkdir -p "$RUNNER_TEMP/appports-ci-results"
+          printf 'CI_DERIVED_DATA_PATH=%s\nCI_RESULTS_DIR=%s\n' \
+            "$RUNNER_TEMP/appports-derived-data" \
+            "$RUNNER_TEMP/appports-ci-results" >> "$GITHUB_ENV"
+          {
+            sw_vers
+            xcodebuild -version
+            uname -m
+          } 2>&1 | tee "$RUNNER_TEMP/appports-ci-results/environment.log"
+
+      - name: Build App
+        id: release_build
+        run: bash .github/scripts/run-xcode-check.sh release
+
+      - name: Validate and Zip Application
+        id: package_app
+        run: |
+          app_path="$CI_DERIVED_DATA_PATH/Build/Products/Release/AppPorts.app"
+          plist_path="$app_path/Contents/Info.plist"
+          archive_path="$RUNNER_TEMP/AppPorts.zip"
+          {
+            /usr/bin/plutil -lint "$plist_path"
+            app_executable="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$plist_path")"
+            if [[ -z "$app_executable" || "$app_executable" == */* \
+              || ! -f "$app_path/Contents/MacOS/$app_executable" \
+              || ! -x "$app_path/Contents/MacOS/$app_executable" ]]; then
+              echo '::error::The built application is missing a valid executable.'
+              exit 1
+            fi
+            printf 'Verified executable: %s\n' "$app_executable"
+            /usr/bin/ditto -c -k --sequesterRsrc --keepParent "$app_path" "$archive_path"
+            /usr/bin/unzip -tq "$archive_path"
+            /usr/bin/shasum -a 256 "$archive_path"
+          } 2>&1 | tee "$CI_RESULTS_DIR/package.log"
+
+      - name: Upload Candidate ZIP
+        id: upload_candidate
+        uses: actions/upload-artifact@v4
+        with:
+          name: AppPorts-Unsigned-Candidate
+          path: ${{ runner.temp }}/AppPorts.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+
+      - name: Publish Validation Summary
+        if: ${{ always() && !cancelled() }}
+        run: |
+          if [[ ! -f .github/scripts/summarize-checks.sh ]]; then
+            printf 'Check summary unavailable: checkout did not provide the summary script (checkout: %s).\n' \
+              '${{ steps.checkout.outcome }}' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          bash .github/scripts/summarize-checks.sh \
+            'Repository checkout' '${{ steps.checkout.outcome }}' \
+            'Build environment' '${{ steps.environment.outcome }}' \
+            'Release build' '${{ steps.release_build.outcome }}' \
+            'Application validation and ZIP' '${{ steps.package_app.outcome }}' \
+            'Candidate artifact upload' '${{ steps.upload_candidate.outcome }}'
+
+      - name: Upload Validation Diagnostics
+        if: ${{ always() && !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: Post-Merge-Release-Diagnostics
+          path: ${{ runner.temp }}/appports-ci-results/
+          if-no-files-found: ignore
+          retention-days: 5
+
+  post-merge-validation:
+    name: Post-merge Validation
+    needs: [changes, tests, release]
+    if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || needs.changes.outputs.run_app == 'true') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Require Tests and Release Build
+        if: ${{ needs.tests.result != 'success' || needs.release.result != 'success' }}
+        run: |
+          echo '::error::The required tests and Release build must both pass before uploading AppPorts-Unsigned.'
+          exit 1
+
+      - name: Download Candidate ZIP
+        uses: actions/download-artifact@v4
+        with:
+          name: AppPorts-Unsigned-Candidate
+          path: ${{ runner.temp }}/appports-candidate
+
+      - name: Upload Application
+        uses: actions/upload-artifact@v4
+        with:
+          name: AppPorts-Unsigned
+          path: ${{ runner.temp }}/appports-candidate/AppPorts.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 5
